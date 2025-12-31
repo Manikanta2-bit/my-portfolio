@@ -3,145 +3,258 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MistMoney | Premium Expense Manager</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <title>Manikanta J | Portfolio</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
 
-    <div class="fog-layer"></div>
-    <div class="particle-container" id="particles"></div>
-    
-    <div class="cursor-glow" id="cursor"></div>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
 
-    <div class="app-container">
-        
-        <header class="glass-card header-card">
-            <div class="top-row">
-                <div class="brand">
-                    <i class="fa-solid fa-cloud-moon"></i> MistMoney
-                </div>
-                <div class="currency-selector">
-                    <select id="currencySelect">
-                        <option value="INR">₹ INR</option>
-                        <option value="USD">$ USD</option>
-                        <option value="EUR">€ EUR</option>
-                        <option value="GBP">£ GBP</option>
-                        <option value="JPY">¥ JPY</option>
-                    </select>
-                </div>
-            </div>
-            
-            <div class="balance-wrapper">
-                <span class="label">Total Balance</span>
-                <h1 class="balance-amount"><span id="currencySymbol">₹</span> <span id="totalBalance">0</span></h1>
-                <p class="insight-text" id="insightText">Everything looks calm today. 😌</p>
-            </div>
-        </header>
-
-        <main id="mainContent" class="content-area">
-            
-            <section id="tab-daily" class="tab-content active">
-                <div class="section-header">
-                    <h2>Today's Vibe</h2>
-                    <button class="add-btn" id="openAddModalBtn"><i class="fa-solid fa-plus"></i></button>
-                </div>
-                <div class="expense-list" id="dailyList">
-                    <div class="empty-state">
-                        <i class="fa-solid fa-wind"></i>
-                        <p>No expenses yet. The mist is clear.</p>
-                    </div>
-                </div>
-            </section>
-
-            <section id="tab-monthly" class="tab-content">
-                <h2>Monthly Stories</h2>
-                <div class="story-cards" id="monthlyStories">
-                    </div>
-            </section>
-
-            <section id="tab-categories" class="tab-content">
-                <h2>Categories</h2>
-                <div class="category-grid">
-                    <div class="cat-card">🍔 Food</div>
-                    <div class="cat-card">🚕 Travel</div>
-                    <div class="cat-card">🏠 Rent</div>
-                    <div class="cat-card">🛍️ Shopping</div>
-                    <div class="cat-card">🎧 Entertainment</div>
-                    <div class="cat-card">📚 Education</div>
-                </div>
-            </section>
-        </main>
-
-        <nav class="glass-dock">
-            <button class="nav-item active" data-target="tab-daily">
-                <i class="fa-solid fa-list"></i>
-            </button>
-            <button class="nav-item" data-target="tab-monthly">
-                <i class="fa-solid fa-book-open"></i>
-            </button>
-            <button class="nav-item" data-target="tab-categories">
-                <i class="fa-solid fa-shapes"></i>
-            </button>
-            <button class="nav-item" id="settingsBtn">
-                <i class="fa-solid fa-gear"></i>
-            </button>
-        </nav>
-
+    <div class="background-animation">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
     </div>
 
-    <div class="modal-overlay" id="addModal">
-        <div class="glass-card modal-card">
-            <div class="modal-header">
-                <h3>New Expense</h3>
-                <button class="close-btn" id="closeModalBtn"><i class="fa-solid fa-xmark"></i></button>
+    <nav class="glass-nav">
+        <div class="logo">Manikanta J<span class="dot">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul><button id="summon-btn" class="anime-btn">
+        <i class="fas fa-bolt"></i> SUMMON
+    </button>
+    
+    <div class="hamburger">
+        <i class="fas fa-bars"></i>
+    </div>
+</nav>
+
+<div id="anime-overlay" class="anime-overlay">
+    <div class="overlay-close">&times;</div>
+    <div class="anime-content">
+        <img src="https://i.ibb.co/cX3rdJpP/download-1-1.jpg" alt="Summoned" id="summoned-img">
+        <div class="glitch-overlay"></div>
+        <h2 class="anime-title">SYSTEM OVERRIDE</h2>
+    </div>
+</div>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+    
+ <nav class="anime-nav">
+    <div class="logo">Manikanta J<span class="dot">.</span></div>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+<button id="summon-btn" class="anime-btn">
+        <i class="fas fa-bolt"></i> SUMMON
+    </button>
+    
+    <div class="hamburger">
+        <i class="fas fa-bars"></i>
+    </div>
+</nav>
+
+<div id="anime-overlay" class="anime-overlay">
+    <div class="overlay-close">&times;</div>
+    <div class="anime-content">
+        <img src="YOUR_ANIME_IMAGE.jpg" alt="Summoned" id="summoned-img">
+        <div class="glitch-overlay"></div>
+        <h2 class="anime-title">SYSTEM OVERRIDE</h2>
+    </div>
+</div>
+
+    <div class="social-sidebar">
+        <a href="https://github.com/Manikanta2-bit" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/manikanta-j-87741a32a" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://www.instagram.com/_.maniiee._reddy_/" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+
+    <section id="home" class="hero-section">
+        <div class="hero-content hidden-element">
+            <h3>Hello, I am</h3>
+            <h1 class="glitch-text">Manikanta J</h1>
+            <div class="typewriter">
+                I am a <span class="typing-text">Engineering Student</span>
             </div>
-            
-            <form id="expenseForm">
-                <div class="input-group">
-                    <label>Amount</label>
-                    <div class="amount-wrapper">
-                        <span class="currency-prefix">₹</span>
-                        <input type="number" id="amountInput" placeholder="0" required autocomplete="off">
+            <p>Engineering Student & Creative Developer crafting futuristic web experiences.</p>
+            <a href="#contact" class="btn-neon">Let's Connect</a>
+        </div>
+        <div class="hero-image-container hidden-element">
+            <div class="image-glow"></div>
+            <img src="https://i.ibb.co/SXW7F1zR/jaibalayya.jpg" alt="Manikanta J" class="hero-img">
+        </div>
+    </section>
+
+    \
+                        
+    <section id="about" class="section">
+    <div class="container hidden-element">
+        <h2 class="section-title">Professional Profile</h2>
+        
+        <div class="about-grid">
+            <div class="glass-card about-bio">
+                <div class="bio-header">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Dr. Ambedkar Institute of Technology</span>
+                </div>
+                <p>
+                    I am an aspiring Engineer driven by a deep-seated curiosity about how things work. My journey at <strong>Dr. AIT</strong> is focused on bridging the gap between theoretical complex systems and efficient, real-world solutions.
+                </p>
+                <p>
+                    I thrive in breaking down complex problems into manageable pieces. Currently, I am specializing in <strong>Data Structures</strong> and <strong>System Design</strong>, aiming to build technology that makes an impact.
+                </p>
+                <div class="about-cta">
+                    <a href="#contact" class="btn-text">If you want to collaborate <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="about-expertise">
+                <div class="expertise-item glass-card">
+                    <div class="exp-icon"><i class="fas fa-microchip"></i></div>
+                    <div class="exp-info">
+                        <h4>Core Logic</h4>
+                        <p>Data Structures & Algorithms</p>
+                    </div>
+                </div>
+                
+                <div class="expertise-item glass-card">
+                    <div class="exp-icon"><i class="fas fa-project-diagram"></i></div>
+                    <div class="exp-info">
+                        <h4>Methodology</h4>
+                        <p>Object Oriented Programming</p>
                     </div>
                 </div>
 
-                <div class="input-group">
-                    <label>What for?</label>
-                    <input type="text" id="descInput" placeholder="e.g. Midnight Pizza" required>
-                </div>
-
-                <div class="input-group">
-                    <label>Category</label>
-                    <div class="chip-selector" id="categorySelector">
-                        <span class="chip active" data-cat="Food">🍔 Food</span>
-                        <span class="chip" data-cat="Travel">🚕 Travel</span>
-                        <span class="chip" data-cat="Shopping">🛍️ Shop</span>
-                        <span class="chip" data-cat="Entertainment">🎧 Fun</span>
-                        <span class="chip" data-cat="Rent">🏠 Rent</span>
+                <div class="expertise-item glass-card highlight-card">
+                    <div class="exp-icon"><i class="fas fa-search-code"></i></div>
+                    <div class="exp-info">
+                        <h4>Actively Learning</h4>
+                        <p>Cloud Computing & AI Integration</p>
                     </div>
                 </div>
-
-                <div class="input-group">
-                    <label>Mood</label>
-                    <div class="mood-selector" id="moodSelector">
-                        <span class="mood-btn active" data-mood="Happy">😄</span>
-                        <span class="mood-btn" data-mood="Chill">😌</span>
-                        <span class="mood-btn" data-mood="Stress">😵</span>
-                        <span class="mood-btn" data-mood="Sad">😢</span>
-                    </div>
-                </div>
-
-                <button type="submit" class="submit-btn">Add to Mist</button>
-            </form>
+            </div>
         </div>
     </div>
+</section>
 
-    <div id="animationLayer"></div>
+    <section id="skills" class="section">
+        <div class="container hidden-element">
+            <h2 class="section-title">Technical Arsenal</h2>
+            <div class="skills-grid">
+                <div class="glass-card skill-card">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML5 & CSS3</h3>
+                </div>
+                <div class="glass-card skill-card">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                </div>
+                <div class="glass-card skill-card">
+                    <i class="fab fa-python"></i>
+                    <h3>Python</h3>
+                </div>
+                <div class="glass-card skill-card">
+                    <i class="fas fa-code"></i>
+                    <h3>C Programming</h3>
+                </div>
+                <div class="glass-card skill-card">
+                    <i class="fas fa-database"></i>
+                    <h3>DSA</h3>
+                </div>
+                <div class="glass-card skill-card">
+                    <i class="fab fa-react"></i>
+                    <h3>Web Dev</h3>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <section id="projects" class="section">
+        <div class="container hidden-element">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                
+                <div class="glass-card project-card" data-modal="modal1">
+                    <div class="project-info">
+                        <h3>Portfolio V1</h3>
+                        <p>A futuristic portfolio using Glassmorphism.</p>
+                        <span class="tag">HTML/CSS</span>
+                        <button class="btn-text">View Details <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="glass-card project-card" data-modal="modal2">
+                    <div class="project-info">
+                        <h3>Task Manager</h3>
+                        <p>A clean To-Do app with local storage.</p>
+                        <span class="tag">JavaScript</span>
+                        <button class="btn-text">View Details <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section   id="contact" class="section">
+    <div class="container hidden-element">
+        <h2 class="section-title">Get In Touch</h2>
+
+        <div class="glow-border-box">
+            <div class="glass-card contact-form-wrapper">
+                <form id="contactForm">
+                    <div class="input-group">
+                        <input type="text" name="name" required>
+                        <label>Your Name</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" name="email" required>
+                        <label>Your Email</label>
+                    </div>
+                    <div class="input-group">
+                        <textarea name="message" required></textarea>
+                        <label>Message</label>
+                    </div>
+                    <button href="mailto:manireddymani359@gmail.com" type="submit" class="btn-neon">Transmit Signal</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+    <footer align="center">
+        <p >Designed & Built by <span>Manikanta J</span> © 2025</p>
+    </footer>
+
+    <div id="modal1" class="modal">
+        <div class="modal-content glass-card">
+            <span class="close-modal">&times;</span>
+            <h2>Portfolio V1</h2>
+            <p>This project showcases my ability to manipulate DOM elements without frameworks. Features include custom cursor tracking and intersection observers.</p>
+            <div class="modal-links">
+                <a href="#" class="btn-neon small">GitHub</a>
+                <a href="#" class="btn-neon small">Live Demo</a>
+            </div>
+        </div>
+    </div>
+    
     <script src="index.js"></script>
 </body>
 </html>
