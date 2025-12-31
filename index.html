@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MistMoney | Premium Expense Manager</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div class="fog-layer"></div>
+    <div class="particle-container" id="particles"></div>
+    
+    <div class="cursor-glow" id="cursor"></div>
+
+    <div class="app-container">
+        
+        <header class="glass-card header-card">
+            <div class="top-row">
+                <div class="brand">
+                    <i class="fa-solid fa-cloud-moon"></i> MistMoney
+                </div>
+                <div class="currency-selector">
+                    <select id="currencySelect">
+                        <option value="INR">₹ INR</option>
+                        <option value="USD">$ USD</option>
+                        <option value="EUR">€ EUR</option>
+                        <option value="GBP">£ GBP</option>
+                        <option value="JPY">¥ JPY</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="balance-wrapper">
+                <span class="label">Total Balance</span>
+                <h1 class="balance-amount"><span id="currencySymbol">₹</span> <span id="totalBalance">0</span></h1>
+                <p class="insight-text" id="insightText">Everything looks calm today. 😌</p>
+            </div>
+        </header>
+
+        <main id="mainContent" class="content-area">
+            
+            <section id="tab-daily" class="tab-content active">
+                <div class="section-header">
+                    <h2>Today's Vibe</h2>
+                    <button class="add-btn" id="openAddModalBtn"><i class="fa-solid fa-plus"></i></button>
+                </div>
+                <div class="expense-list" id="dailyList">
+                    <div class="empty-state">
+                        <i class="fa-solid fa-wind"></i>
+                        <p>No expenses yet. The mist is clear.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="tab-monthly" class="tab-content">
+                <h2>Monthly Stories</h2>
+                <div class="story-cards" id="monthlyStories">
+                    </div>
+            </section>
+
+            <section id="tab-categories" class="tab-content">
+                <h2>Categories</h2>
+                <div class="category-grid">
+                    <div class="cat-card">🍔 Food</div>
+                    <div class="cat-card">🚕 Travel</div>
+                    <div class="cat-card">🏠 Rent</div>
+                    <div class="cat-card">🛍️ Shopping</div>
+                    <div class="cat-card">🎧 Entertainment</div>
+                    <div class="cat-card">📚 Education</div>
+                </div>
+            </section>
+        </main>
+
+        <nav class="glass-dock">
+            <button class="nav-item active" data-target="tab-daily">
+                <i class="fa-solid fa-list"></i>
+            </button>
+            <button class="nav-item" data-target="tab-monthly">
+                <i class="fa-solid fa-book-open"></i>
+            </button>
+            <button class="nav-item" data-target="tab-categories">
+                <i class="fa-solid fa-shapes"></i>
+            </button>
+            <button class="nav-item" id="settingsBtn">
+                <i class="fa-solid fa-gear"></i>
+            </button>
+        </nav>
+
+    </div>
+
+    <div class="modal-overlay" id="addModal">
+        <div class="glass-card modal-card">
+            <div class="modal-header">
+                <h3>New Expense</h3>
+                <button class="close-btn" id="closeModalBtn"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            
+            <form id="expenseForm">
+                <div class="input-group">
+                    <label>Amount</label>
+                    <div class="amount-wrapper">
+                        <span class="currency-prefix">₹</span>
+                        <input type="number" id="amountInput" placeholder="0" required autocomplete="off">
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>What for?</label>
+                    <input type="text" id="descInput" placeholder="e.g. Midnight Pizza" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Category</label>
+                    <div class="chip-selector" id="categorySelector">
+                        <span class="chip active" data-cat="Food">🍔 Food</span>
+                        <span class="chip" data-cat="Travel">🚕 Travel</span>
+                        <span class="chip" data-cat="Shopping">🛍️ Shop</span>
+                        <span class="chip" data-cat="Entertainment">🎧 Fun</span>
+                        <span class="chip" data-cat="Rent">🏠 Rent</span>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Mood</label>
+                    <div class="mood-selector" id="moodSelector">
+                        <span class="mood-btn active" data-mood="Happy">😄</span>
+                        <span class="mood-btn" data-mood="Chill">😌</span>
+                        <span class="mood-btn" data-mood="Stress">😵</span>
+                        <span class="mood-btn" data-mood="Sad">😢</span>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">Add to Mist</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="animationLayer"></div>
+
+    <script src="index.js"></script>
+</body>
+</html>
